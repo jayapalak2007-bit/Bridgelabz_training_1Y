@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7de1ed21-c8f1-45d1-ac06-28e6cf59f448" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Method/AreaOfCircle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Method/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Method/Solution.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/com/gla/Arrays/Student.java" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="399Z20c0Jqk4eJpStLgYlIJItRZ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Employe.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Factors.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MeanHeight.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Multiplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NumberCheck.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OddandEven.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Practice.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Practice12.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Practice2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Student.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Table.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ValueArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Voting.executor&quot;: &quot;Run&quot;,
+    &quot;Application.com.Gla1.Arrays.Employe.executor&quot;: &quot;Run&quot;,
+    &quot;Application.practice.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Arrays&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/DELL/OneDrive/Desktop/Bridgelabz_training_1Y/Bridgelabz_triaining/src/com/gla/Arrays&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/DELL/OneDrive/Desktop/Bridgelabz_training_1Y/Bridgelabz_triaining/src/Main.java&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\DELL\OneDrive\Desktop\Bridgelabz_training_1Y\Bridgelabz_triaining\src\com\gla\Arrays" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.OddandEven">
+    <configuration name="Factors" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.Gla1.Arrays.Java_Practice_Level1.Factors" />
+      <module name="Bridgelabz_triaining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.Gla1.Arrays.Java_Practice_Level1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MeanHeight" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.Gla1.Arrays.Java_Practice_Level1.MeanHeight" />
+      <module name="Bridgelabz_triaining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.Gla1.Arrays.Java_Practice_Level1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OddandEven" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.Gla1.Arrays.Java_Practice_Level1.OddandEven" />
+      <module name="Bridgelabz_triaining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.Gla1.Arrays.Java_Practice_Level1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Practice" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.Gla1.Arrays.Practice" />
+      <module name="Bridgelabz_triaining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.Gla1.Arrays.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Table" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.Gla1.Arrays.Java_Practice_Level1.Table" />
+      <module name="Bridgelabz_triaining" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.Gla1.Arrays.Java_Practice_Level1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.OddandEven" />
+        <item itemvalue="Application.Factors" />
+        <item itemvalue="Application.Practice" />
+        <item itemvalue="Application.MeanHeight" />
+        <item itemvalue="Application.Table" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7de1ed21-c8f1-45d1-ac06-28e6cf59f448" name="Changes" comment="" />
+      <created>1770110038662</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770110038662</updated>
+      <workItem from="1770110041866" duration="1521000" />
+      <workItem from="1770112203291" duration="451000" />
+      <workItem from="1770195708379" duration="6627000" />
+      <workItem from="1770268061418" duration="215000" />
+      <workItem from="1770268755095" duration="5218000" />
+      <workItem from="1770453602873" duration="5335000" />
+      <workItem from="1770534411337" duration="89000" />
+      <workItem from="1770560826049" duration="3311000" />
+      <workItem from="1770611741951" duration="6000" />
+      <workItem from="1770611774722" duration="1010000" />
+      <workItem from="1770712052307" duration="89000" />
+      <workItem from="1770713742647" duration="123000" />
+      <workItem from="1770713899796" duration="12000" />
+      <workItem from="1770828358496" duration="70000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/com/gla/Arrays/Employe.java</url>
+          <line>3</line>
+          <properties class="com.gla.Arrays.Employe">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
