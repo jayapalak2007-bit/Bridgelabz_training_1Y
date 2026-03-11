@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="00dfcde0-0fe3-4c2a-bacf-8943a63d8a92" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Athlete.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Chocolate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/MaximumHandshakes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Natural.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Num3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Number.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/QandR.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/SimpleIntrest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Spring.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/Trignometry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level1/WindChill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/BMI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Convert.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Converter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Factors.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Friends.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/LeapYear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/NumberCheck.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Quardratic.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/RandomArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/SumOfNatural.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Unit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level2/Vote.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Calender.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Collinear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/DistanceLine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/FactorArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Football.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/HarshadNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/NumberChecker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Otp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Perfectnumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Primenumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/com/GLA/Level3/Reverse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/Runner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Bridgelabz_triaining/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Bridgelabz_triaining/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/ArrayChar.java" beforeDir="false" afterPath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/ArrayChar.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3AeKih2Ls2dyv56ddPlcmWD4he2" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Athlete.executor": "Run",
+    "Application.BMI.executor": "Run",
+    "Application.Calender.executor": "Run",
+    "Application.Chocolate.executor": "Run",
+    "Application.Collinear.executor": "Run",
+    "Application.Convert.executor": "Run",
+    "Application.Converter.executor": "Run",
+    "Application.DistanceLine.executor": "Run",
+    "Application.FactorArray.executor": "Run",
+    "Application.Factors.executor": "Run",
+    "Application.Football.executor": "Run",
+    "Application.Friends.executor": "Run",
+    "Application.HarshadNumber.executor": "Run",
+    "Application.LeapYear.executor": "Run",
+    "Application.MaximumHandshakes.executor": "Run",
+    "Application.Natural.executor": "Run",
+    "Application.Num3.executor": "Run",
+    "Application.Number.executor": "Run",
+    "Application.NumberCheck.executor": "Run",
+    "Application.NumberChecker.executor": "Run",
+    "Application.Otp.executor": "Run",
+    "Application.Perfectnumber.executor": "Run",
+    "Application.Primenumber.executor": "Run",
+    "Application.QandR.executor": "Run",
+    "Application.Quardratic.executor": "Run",
+    "Application.Reverse.executor": "Run",
+    "Application.SimpleIntrest.executor": "Run",
+    "Application.Spring.executor": "Run",
+    "Application.SumOfNatural.executor": "Run",
+    "Application.Trignometry.executor": "Run",
+    "Application.Unit.executor": "Run",
+    "Application.Vote.executor": "Run",
+    "Application.WindChill.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "05-string-API",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/DELL/OneDrive/Desktop/Bridgelabz_training_1Y/Methods/src/Main.java",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.DistanceLine">
+    <configuration name="Calender" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.GLA.Level3.Calender" />
+      <module name="Methods" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.GLA.Level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Collinear" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.GLA.Level3.Collinear" />
+      <module name="Methods" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.GLA.Level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DistanceLine" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.GLA.Level3.DistanceLine" />
+      <module name="Methods" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.GLA.Level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FactorArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.GLA.Level3.FactorArray" />
+      <module name="Methods" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.GLA.Level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Otp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.GLA.Level3.Otp" />
+      <module name="Methods" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.GLA.Level3.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.DistanceLine" />
+        <item itemvalue="Application.Collinear" />
+        <item itemvalue="Application.Calender" />
+        <item itemvalue="Application.Otp" />
+        <item itemvalue="Application.FactorArray" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="00dfcde0-0fe3-4c2a-bacf-8943a63d8a92" name="Changes" comment="" />
+      <created>1772947728152</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772947728152</updated>
+      <workItem from="1772947733529" duration="15000" />
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/com/GLA/Level2/Unit.java</url>
+          <line>32</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,33 @@
+package com.GLA.Level2;
+
+import java.util.Scanner;
+
+public class Quardratic {
+
+    public static void roots(double a,double b,double c){
+
+        double delta=b*b-4*a*c;
+
+        if(delta>0){
+            double r1=(-b+Math.sqrt(delta))/(2*a);
+            double r2=(-b-Math.sqrt(delta))/(2*a);
+            System.out.println(r1+" "+r2);
+        }
+        else if(delta==0){
+            System.out.println(-b/(2*a));
+        }
+        else
+            System.out.println("No real roots");
+    }
+
+    public static void main(String[] args){
+
+        Scanner sc=new Scanner(System.in);
+
+        double a=sc.nextDouble();
+        double b=sc.nextDouble();
+        double c=sc.nextDouble();
+
+        roots(a,b,c);
+    }
+}
