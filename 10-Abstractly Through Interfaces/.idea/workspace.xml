@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="66d259c7-9195-4f10-937e-ed872c0f4054" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/DigitalPayment/CreditCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/DigitalPayment/Payment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/DigitalPayment/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/DigitalPayment/UPI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/MultiVehicle/Bike.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/MultiVehicle/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/MultiVehicle/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/MultiVehicle/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/SmartDevice/AC.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/SmartDevice/Light.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/SmartDevice/Runner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Com/GLA/DefiningandImplementingInterfaces/SmartDevice/SmartDevice.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/Employe.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/Employe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/PartTimeEmployee.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/PartTimeEmployee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/Runner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Abstractionssss/Runner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Handling.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Handling.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Practise.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Practise.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Exception/Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Runner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Runner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Teacher.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Advanced Topic/src/com/GLA/Inheritencee/Teacher.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Bridgelabz_triaining/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Bridgelabz_triaining/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Method2/src/Com/Gla/Solution.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Method2/src/Com/Gla/Solution.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Methods/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Methods/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Package/src/Com/MainApp/MainApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Package/src/Com/MainApp/MainApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Package/src/Com/StaticDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Package/src/Com/StaticDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/ArrayChar.java" beforeDir="false" afterPath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/ArrayChar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/Runner.java" beforeDir="false" afterPath="$PROJECT_DIR$/../String API/src/com/GLA/Level1/Runner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../String API/src/com/GLA/Level2/Length.java" beforeDir="false" afterPath="$PROJECT_DIR$/../String API/src/com/GLA/Level2/Length.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3BIyEbPjjm45KHeK0807Xh7oWys" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.Runner.executor": "Run",
+    "Application.Com.GLA.DefiningandImplementingInterfaces.MultiVehicle.Runner.executor": "Run",
+    "Application.Runner.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "09-Encapsulation",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/DELL/OneDrive/Desktop/Bridgelabz_training_1Y/10-Abstractly Through Interfaces/src/Main.java",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.Runner">
+    <configuration name="Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.Runner" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.Runner" />
+      <module name="10-Abstractly Through Interfaces" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Com.GLA.DefiningandImplementingInterfaces.MultiVehicle.Runner" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Com.GLA.DefiningandImplementingInterfaces.MultiVehicle.Runner" />
+      <module name="10-Abstractly Through Interfaces" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Com.GLA.DefiningandImplementingInterfaces.MultiVehicle.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Runner" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Com.GLA.DefiningandImplementingInterfaces.SmartDevice.Runner" />
+      <module name="10-Abstractly Through Interfaces" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Com.GLA.DefiningandImplementingInterfaces.SmartDevice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Com.GLA.DefiningandImplementingInterfaces.DigitalPayment.Runner" />
+        <item itemvalue="Application.Com.GLA.DefiningandImplementingInterfaces.MultiVehicle.Runner" />
+        <item itemvalue="Application.Runner" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="66d259c7-9195-4f10-937e-ed872c0f4054" name="Changes" comment="" />
+      <created>1774190774003</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774190774003</updated>
+    </task>
+    <servers />
+  </component>
+</project>
